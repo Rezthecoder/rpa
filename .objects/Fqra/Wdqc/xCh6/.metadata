@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Use Application ",
+  "Type": "Screen",
+  "Id": "xCh6lDY8rEidjDJubJsd2Q",
+  "Reference": "g-qjMmIFyU2X3mvq3PWtTA/xCh6lDY8rEidjDJubJsd2Q",
+  "ParentRef": "g-qjMmIFyU2X3mvq3PWtTA/Wdqcvhf3ckSeku0TpZKCqw",
+  "Created": "2026-03-31T09:50:51.5536987Z",
+  "Updated": "2026-03-31T09:50:51.5536987Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.28.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
